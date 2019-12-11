@@ -4,7 +4,7 @@
 
 **Getting started**
 
-* [Polynoms and Monoms] 
+* [Polynoms and Monoms](https://github.com/gofna/EX1-OOP/wiki/Polynom-and-Monom-classes)
 
 * [Complex functions and GUI](https://github.com/gofna/EX1-OOP/wiki/Complex-function-and-GUI)
 
