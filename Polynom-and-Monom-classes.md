@@ -7,9 +7,9 @@ the class implement the interface "function" and build a simple Monom of shape a
 
 the class implement the interface "Polynom_able" and build a Polynom by using arrayList – each monom in different cell, arranged by the powers from the biggest to the smallest. We use the arrayList's method "sort" and the Monom_comperator's method "compare" to sort the Polynom. The class support the functions- add, multiply, substract , equals functionality.
 it also support the following:
-1.Riemann's Integral
-2.Finding a numerical value between two values (currently support root only f(x)=0).
-3.Derivative
+1. Riemann's Integral
+2. Finding a numerical value between two values (currently support root only f(x)=0).
+3. Derivative
 
 **Monom_comperator class**
 
