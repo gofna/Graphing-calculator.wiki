@@ -11,6 +11,6 @@ it also support the following:
 2.Finding a numerical value between two values (currently support root only f(x)=0).
 3.Derivative
 
-**Monom_comperator class **
+**Monom_comperator class**
 
 the class contain a compare function between the two powers of the monoms. We use it to sort the polynom (in the Polynom class) by the power- from the biggest to the smallest in the arrayList.
