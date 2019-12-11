@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/gofna/EX1-OOP/wiki)
 
-**Getting started**
+**project information**
 
 * [Polynoms and Monoms](https://github.com/gofna/EX1-OOP/wiki/Polynom-and-Monom-classes)
 
